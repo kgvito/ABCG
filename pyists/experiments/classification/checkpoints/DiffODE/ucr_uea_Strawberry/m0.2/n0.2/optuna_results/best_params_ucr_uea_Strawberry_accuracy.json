@@ -1,0 +1,23 @@
+{
+    "n_nodes": 64,
+    "hidden_dim": 32,
+    "node_embed_dim": 16,
+    "pos_embed_dim": 16,
+    "num_layers": 3,
+    "dropout": 0.2,
+    "time_embed_dim": 16,
+    "num_timesteps": 500,
+    "beta_schedule": "cosine",
+    "beta_start": 0.001,
+    "beta_end": 0.01,
+    "lr": 0.001,
+    "batch_size": 128,
+    "weight_decay": 0.001,
+    "optimizer": "adamw",
+    "scheduler": "linear",
+    "class_weight": true,
+    "best_value": 0.7575757575757576,
+    "dataset": "ucr_uea_Strawberry",
+    "metric": "accuracy",
+    "date": "2025-08-01 14:46:50"
+}

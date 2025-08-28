@@ -1,0 +1,32 @@
+# dataset parameters
+dataset_name: "ucr_uea"
+missing_rate: 0.0
+noise_rate: 0.0
+static_dim: 0
+
+# model parameters
+d_hidden: 128
+n_layers: 2
+dropout: 0.1
+bidirectional: True
+batch_first: True
+bias: True
+
+
+# training parameters
+batch_size: 256
+epochs: 100
+optimizer: "adamw"
+lr: 1e-4
+num_workers: 0
+device: "cuda"
+verbose: True
+class_weight: False
+scheduler: "none"
+patience: 20
+weight_decay: 0.0
+
+# saving parameters
+saving_path: "./checkpoints"
+model_save_name: "macho_lstm.pyists"
+model_saving_strategy: "best"

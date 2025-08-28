@@ -1,0 +1,19 @@
+{
+    "n_layers": 3,
+    "d_model": 64,
+    "n_hidden": 32,
+    "n_head": 4,
+    "d_k": 64,
+    "d_v": 32,
+    "dropout": 0.0,
+    "warp_num": "0_1",
+    "lr": 0.0005,
+    "batch_size": 32,
+    "weight_decay": 0.0,
+    "optimizer": "adam",
+    "scheduler": "none",
+    "best_value": 0.38224852071005916,
+    "dataset": "ucr_uea_FaceAll",
+    "metric": "accuracy",
+    "date": "2025-07-27 19:24:34"
+}

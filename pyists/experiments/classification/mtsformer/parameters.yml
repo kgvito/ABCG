@@ -1,0 +1,33 @@
+# dataset parameters
+dataset_name: "physionet_2012"
+missing_rate: 0.0
+noise_rate: 0.0
+static_dim: 9
+
+# model parameters
+n_hidden: 128
+n_layers: 1
+n_head: 2
+dropout: 0.4
+
+# training parameters
+batch_size: 256
+epochs: 50
+optimizer: "adamw"
+lr: 5e-4
+num_workers: 0
+device: "cuda"
+scheduler: "none"
+patience: 10
+weight_decay: 1e-3
+
+# saving parameters
+saving_path: "./checkpoints"
+model_save_name: "physionet_2012_mtsformer.pyists"
+model_saving_strategy: "best"
+
+# Optuna hyperparameter optimization parameters
+optuna_n_trials: 50
+optuna_metric: "roc_auc"
+optuna_direction: "maximize"
+optuna_study_name: "mtsformer_optimization"

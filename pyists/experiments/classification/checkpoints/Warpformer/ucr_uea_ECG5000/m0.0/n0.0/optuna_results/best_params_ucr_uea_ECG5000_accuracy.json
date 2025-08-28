@@ -1,0 +1,19 @@
+{
+    "n_layers": 1,
+    "d_model": 64,
+    "n_hidden": 64,
+    "n_head": 2,
+    "d_k": 32,
+    "d_v": 32,
+    "dropout": 0.1,
+    "warp_num": "0_0.2_1.2",
+    "lr": 0.001,
+    "batch_size": 32,
+    "weight_decay": 1e-05,
+    "optimizer": "adam",
+    "scheduler": "none",
+    "best_value": 0.8922222222222222,
+    "dataset": "ucr_uea_ECG5000",
+    "metric": "accuracy",
+    "date": "2025-07-28 00:41:23"
+}

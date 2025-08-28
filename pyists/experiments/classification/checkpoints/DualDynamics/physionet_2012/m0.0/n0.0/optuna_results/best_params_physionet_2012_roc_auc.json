@@ -1,0 +1,16 @@
+{
+    "hidden_channels": 128,
+    "num_hidden_layers": 1,
+    "input_option": "x",
+    "flow_option": "g",
+    "lr": 0.0005,
+    "batch_size": 128,
+    "weight_decay": 0.0001,
+    "optimizer": "adamw",
+    "scheduler": "none",
+    "class_weight": false,
+    "best_value": 0.6740033222591363,
+    "dataset": "physionet_2012",
+    "metric": "roc_auc",
+    "date": "2025-07-28 07:15:42"
+}

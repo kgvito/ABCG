@@ -1,0 +1,17 @@
+{
+    "max_time": 24.0,
+    "type_distance": "squared",
+    "gru_unit": 64,
+    "gru_dropout": 0.1,
+    "pseudo_latent_dropout": 0.0,
+    "lr": 0.005,
+    "batch_size": 32,
+    "optimizer": "adamw",
+    "weight_decay": 1e-06,
+    "scheduler": "cosine",
+    "class_weight": false,
+    "best_value": 0.6911596760797343,
+    "dataset": "physionet_2012",
+    "metric": "roc_auc",
+    "date": "2025-07-28 22:44:35"
+}

@@ -1,0 +1,18 @@
+{
+    "architecture": 4,
+    "n_phi_layers": 3,
+    "n_psi_layers": 2,
+    "max_timescale": 1000,
+    "n_positional_dims": 2,
+    "output_dims": 64,
+    "lr": 0.0001,
+    "batch_size": 32,
+    "weight_decay": 0.001,
+    "optimizer": "adamw",
+    "scheduler": "none",
+    "class_weight": false,
+    "best_value": 0.874,
+    "dataset": "ucr_uea_ECG5000",
+    "metric": "accuracy",
+    "date": "2025-08-03 15:47:29"
+}

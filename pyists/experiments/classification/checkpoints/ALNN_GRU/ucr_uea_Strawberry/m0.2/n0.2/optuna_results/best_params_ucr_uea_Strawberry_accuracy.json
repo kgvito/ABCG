@@ -1,0 +1,19 @@
+{
+    "max_time": 12.0,
+    "type_distance": "squared",
+    "init_time": 0.3,
+    "time_interval": 1.0,
+    "gru_unit": 96,
+    "gru_dropout": 0.0,
+    "pseudo_latent_dropout": 0.1,
+    "lr": 0.01,
+    "batch_size": 128,
+    "optimizer": "adam",
+    "weight_decay": 0.0,
+    "scheduler": "warmup_cosine",
+    "class_weight": true,
+    "best_value": 0.6767676767676768,
+    "dataset": "ucr_uea_Strawberry",
+    "metric": "accuracy",
+    "date": "2025-08-02 18:38:01"
+}

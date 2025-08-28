@@ -1,0 +1,25 @@
+# 数据集参数
+dataset_name: "physionet_2012"
+missing_rate: 0.0
+noise_rate: 0.0
+
+# 模型参数
+d_hidden: 32
+n_layers: 1
+dropout: 0.3
+
+
+# 训练参数
+batch_size: 64
+epochs: 50
+optimizer: "adam"
+lr: 1e-3
+num_workers: 0
+device: "cuda"
+scheduler: "none"
+patience: 10
+weight_decay: 0.0
+
+# 保存参数
+saving_path: "./checkpoints"
+model_saving_strategy: "best"

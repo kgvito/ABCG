@@ -1,0 +1,47 @@
+# LatentSDE Classification Parameters - Optimized
+dataset_name: physionet_2012
+missing_rate: 0.0
+noise_rate: 0.0
+static_dim: 0
+
+# model parameters - balance performance and speed
+n_hidden: 64  # decrease hidden dimension to improve speed
+hidden_hidden_channels: 64  # decrease internal network capacity
+num_hidden_layers: 2  # keep single layer network
+interpolation: cubic
+
+# SDE specific parameters - optimize speed
+noise_type: diagonal  # use diagonal noise to improve stability
+dt: 0.001  # increase integration step size to improve speed
+method: euler  # use stable integration method
+
+  # loss weight - optimize speed, reduce computation
+kl_weight: 0.1  # further reduce KL divergence weight
+recon_weight: 0.1  # completely disable reconstruction loss to improve speed
+
+# training parameters - optimize training speed
+batch_size: 256  # increase batch size to improve training efficiency
+epochs: 50  # reduce training epochs
+optimizer: adam  # use AdamW optimizer
+lr: 1e-3  # decrease learning rate to improve stability
+weight_decay: 0.0  # add weight decay to prevent overfitting
+num_workers: 0
+device: cuda
+
+      # learning rate scheduler
+scheduler: none  # disable learning rate scheduler
+# warmup_epochs: 10  # add warmup stage
+# min_lr: 1e-6  # minimum learning rate
+
+# regularization
+dropout: 0.3  # increase dropout to prevent overfitting
+label_smoothing: 0.0  # add label smoothing
+
+# early stopping strategy
+patience: 10  # ensure patience < epochs
+min_delta: 0.0001  # minimum improvement threshold
+
+# saving parameters
+saving_path: ./checkpoints
+model_save_name: asas_latentsde.pyists
+model_saving_strategy: best

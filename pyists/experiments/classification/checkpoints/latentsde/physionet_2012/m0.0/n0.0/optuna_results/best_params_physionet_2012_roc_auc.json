@@ -1,0 +1,21 @@
+{
+    "n_hidden": 64,
+    "dropout": 0.3,
+    "method": "euler",
+    "dt": 0.001,
+    "kl_weight": 0.1,
+    "recon_weight": 0.1,
+    "hidden_hidden_channels": 64,
+    "num_hidden_layers": 2,
+    "interpolation": "cubic",
+    "lr": 0.005,
+    "batch_size": 256,
+    "weight_decay": 0.0,
+    "optimizer": "Adam",
+    "scheduler": "none",
+    "class_weight": false,
+    "best_value": 0.7684800664451827,
+    "dataset": "physionet_2012",
+    "metric": "roc_auc",
+    "date": "2025-07-25 20:43:50"
+}

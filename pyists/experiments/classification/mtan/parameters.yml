@@ -1,0 +1,28 @@
+# dataset parameters
+dataset_name: "physionet_2012"
+missing_rate: 0.0
+noise_rate: 0.0
+
+# model parameters (consistent with original paper)
+rec_hidden: 256
+n_heads: 2
+embed_time: 128
+gen_hidden: 50
+latent_dim: 20
+alpha: 100
+
+# training parameters (consistent with original paper)
+batch_size: 50
+epochs: 300  # original paper niters set to 300
+optimizer: "adam"
+lr: 1e-4  # original paper lr set to 0.0001 p12:1e-4
+num_workers: 0
+device: "cuda"
+scheduler: "none"
+patience: 100
+dropout: 0.4
+
+# saving parameters
+saving_path: "./checkpoints"
+model_save_name: "physionet_2012_mtan.pyists"
+model_saving_strategy: "best"

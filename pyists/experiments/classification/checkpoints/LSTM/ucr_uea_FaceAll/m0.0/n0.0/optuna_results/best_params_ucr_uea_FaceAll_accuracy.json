@@ -1,0 +1,16 @@
+{
+    "d_hidden": 128,
+    "n_layers": 2,
+    "dropout": 0.1,
+    "bidirectional": false,
+    "lr": 0.001,
+    "batch_size": 64,
+    "weight_decay": 1e-05,
+    "optimizer": "AdamW",
+    "scheduler": "linear",
+    "class_weight": false,
+    "best_value": 0.6473372781065089,
+    "dataset": "ucr_uea_FaceAll",
+    "metric": "accuracy",
+    "date": "2025-07-24 23:38:00"
+}

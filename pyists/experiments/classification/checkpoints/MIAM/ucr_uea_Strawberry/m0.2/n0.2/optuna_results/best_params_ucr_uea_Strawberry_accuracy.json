@@ -1,0 +1,22 @@
+{
+    "d_model": 64,
+    "d_ff": 128,
+    "num_stack": 3,
+    "num_heads": 2,
+    "n_iter": 2,
+    "alpha": 5.0,
+    "gamma": 2.0,
+    "beta": 0.5,
+    "delta": 2.0,
+    "l1_reg": 1e-05,
+    "lr": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0.0001,
+    "optimizer": "adam",
+    "scheduler": "warmup_cosine",
+    "class_weight": false,
+    "best_value": 0.9494949494949495,
+    "dataset": "ucr_uea_Strawberry",
+    "metric": "accuracy",
+    "date": "2025-08-01 08:32:53"
+}

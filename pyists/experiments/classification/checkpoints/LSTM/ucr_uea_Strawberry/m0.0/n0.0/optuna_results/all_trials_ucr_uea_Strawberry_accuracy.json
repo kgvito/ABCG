@@ -1,0 +1,852 @@
+[
+    {
+        "number": 0,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 2,
+            "dropout": 0.1,
+            "bidirectional": true,
+            "lr": 0.0001,
+            "batch_size": 32,
+            "weight_decay": 0.0001,
+            "optimizer": "Adam",
+            "scheduler": "linear",
+            "class_weight": true
+        },
+        "value": 0.8621621621621621,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 1,
+        "params": {
+            "d_hidden": 128,
+            "n_layers": 1,
+            "dropout": 0.0,
+            "bidirectional": true,
+            "lr": 0.0001,
+            "batch_size": 32,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "warmup_cosine",
+            "class_weight": false
+        },
+        "value": 0.8297297297297297,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 2,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 1,
+            "dropout": 0.1,
+            "bidirectional": false,
+            "lr": 0.001,
+            "batch_size": 16,
+            "weight_decay": 1e-05,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": true
+        },
+        "value": 0.8594594594594595,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 3,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 1,
+            "dropout": 0.3,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 16,
+            "weight_decay": 0.0001,
+            "optimizer": "SGD",
+            "scheduler": "none",
+            "class_weight": false
+        },
+        "value": 0.6432432432432432,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 4,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 1,
+            "dropout": 0.1,
+            "bidirectional": false,
+            "lr": 0.001,
+            "batch_size": 128,
+            "weight_decay": 0.001,
+            "optimizer": "Adam",
+            "scheduler": "warmup_cosine",
+            "class_weight": true
+        },
+        "value": 0.8054054054054054,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 5,
+        "params": {
+            "d_hidden": 128,
+            "n_layers": 1,
+            "dropout": 0.2,
+            "bidirectional": true,
+            "lr": 0.001,
+            "batch_size": 32,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "linear",
+            "class_weight": true
+        },
+        "value": 0.8135135135135135,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 6,
+        "params": {
+            "d_hidden": 128,
+            "n_layers": 1,
+            "dropout": 0.2,
+            "bidirectional": false,
+            "lr": 0.005,
+            "batch_size": 16,
+            "weight_decay": 0.0001,
+            "optimizer": "Adam",
+            "scheduler": "step",
+            "class_weight": true
+        },
+        "value": 0.43243243243243246,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 7,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 2,
+            "dropout": 0.3,
+            "bidirectional": false,
+            "lr": 0.001,
+            "batch_size": 64,
+            "weight_decay": 1e-06,
+            "optimizer": "SGD",
+            "scheduler": "linear",
+            "class_weight": true
+        },
+        "value": 0.6432432432432432,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 8,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 1,
+            "dropout": 0.5,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 32,
+            "weight_decay": 0.0001,
+            "optimizer": "SGD",
+            "scheduler": "warmup_cosine",
+            "class_weight": false
+        },
+        "value": 0.6432432432432432,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 9,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 1,
+            "dropout": 0.1,
+            "bidirectional": true,
+            "lr": 0.001,
+            "batch_size": 64,
+            "weight_decay": 0.0001,
+            "optimizer": "Adam",
+            "scheduler": "cosine",
+            "class_weight": true
+        },
+        "value": 0.8486486486486486,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 10,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 2,
+            "dropout": 0.0,
+            "bidirectional": true,
+            "lr": 0.0001,
+            "batch_size": 128,
+            "weight_decay": 1e-05,
+            "optimizer": "Adam",
+            "scheduler": "linear",
+            "class_weight": false
+        },
+        "value": 0.6270270270270271,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 11,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 3,
+            "dropout": 0.1,
+            "bidirectional": false,
+            "lr": 0.0001,
+            "batch_size": 16,
+            "weight_decay": 1e-05,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": true
+        },
+        "value": 0.8648648648648649,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 12,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 3,
+            "dropout": 0.1,
+            "bidirectional": false,
+            "lr": 0.0001,
+            "batch_size": 16,
+            "weight_decay": 1e-05,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": true
+        },
+        "value": 0.8324324324324325,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 13,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 3,
+            "dropout": 0.1,
+            "bidirectional": false,
+            "lr": 0.0001,
+            "batch_size": 32,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "cosine",
+            "class_weight": true
+        },
+        "value": 0.8378378378378378,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 14,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 3,
+            "dropout": 0.5,
+            "bidirectional": false,
+            "lr": 0.0001,
+            "batch_size": 16,
+            "weight_decay": 1e-05,
+            "optimizer": "Adam",
+            "scheduler": "step",
+            "class_weight": true
+        },
+        "value": 0.6432432432432432,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 15,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.1,
+            "bidirectional": true,
+            "lr": 0.005,
+            "batch_size": 32,
+            "weight_decay": 0.0001,
+            "optimizer": "AdamW",
+            "scheduler": "linear",
+            "class_weight": true
+        },
+        "value": 0.8324324324324325,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 16,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 3,
+            "dropout": 0.1,
+            "bidirectional": true,
+            "lr": 0.0001,
+            "batch_size": 64,
+            "weight_decay": 1e-05,
+            "optimizer": "Adam",
+            "scheduler": "none",
+            "class_weight": true
+        },
+        "value": 0.518918918918919,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 17,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 2,
+            "dropout": 0.1,
+            "bidirectional": false,
+            "lr": 0.0001,
+            "batch_size": 128,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": true
+        },
+        "value": 0.4891891891891892,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 18,
+        "params": {
+            "d_hidden": 128,
+            "n_layers": 2,
+            "dropout": 0.0,
+            "bidirectional": false,
+            "lr": 0.0001,
+            "batch_size": 16,
+            "weight_decay": 1e-05,
+            "optimizer": "Adam",
+            "scheduler": "linear",
+            "class_weight": false
+        },
+        "value": 0.8297297297297297,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 19,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 3,
+            "dropout": 0.3,
+            "bidirectional": true,
+            "lr": 0.005,
+            "batch_size": 32,
+            "weight_decay": 0.0001,
+            "optimizer": "SGD",
+            "scheduler": "step",
+            "class_weight": true
+        },
+        "value": 0.6432432432432432,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 20,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 3,
+            "dropout": 0.2,
+            "bidirectional": false,
+            "lr": 0.0005,
+            "batch_size": 16,
+            "weight_decay": 0.0001,
+            "optimizer": "AdamW",
+            "scheduler": "cosine",
+            "class_weight": true
+        },
+        "value": 0.8378378378378378,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 21,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 2,
+            "dropout": 0.1,
+            "bidirectional": false,
+            "lr": 0.001,
+            "batch_size": 16,
+            "weight_decay": 1e-05,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": true
+        },
+        "value": 0.8297297297297297,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 22,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 2,
+            "dropout": 0.1,
+            "bidirectional": false,
+            "lr": 0.001,
+            "batch_size": 16,
+            "weight_decay": 1e-05,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": true
+        },
+        "value": 0.8297297297297297,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 23,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 3,
+            "dropout": 0.1,
+            "bidirectional": false,
+            "lr": 0.0001,
+            "batch_size": 16,
+            "weight_decay": 1e-05,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": true
+        },
+        "value": 0.8324324324324325,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 24,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 3,
+            "dropout": 0.5,
+            "bidirectional": false,
+            "lr": 0.0001,
+            "batch_size": 16,
+            "weight_decay": 1e-05,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": true
+        },
+        "value": 0.8243243243243243,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 25,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 2,
+            "dropout": 0.1,
+            "bidirectional": false,
+            "lr": 0.001,
+            "batch_size": 32,
+            "weight_decay": 1e-05,
+            "optimizer": "Adam",
+            "scheduler": "linear",
+            "class_weight": true
+        },
+        "value": 0.8297297297297297,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 26,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 1,
+            "dropout": 0.1,
+            "bidirectional": true,
+            "lr": 0.005,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": false
+        },
+        "value": 0.8432432432432433,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 27,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 2,
+            "dropout": 0.1,
+            "bidirectional": false,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": true
+        },
+        "value": 0.8648648648648649,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 28,
+        "params": {
+            "d_hidden": 128,
+            "n_layers": 2,
+            "dropout": 0.1,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "SGD",
+            "scheduler": "linear",
+            "class_weight": true
+        },
+        "value": 0.6432432432432432,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 29,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.0,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "Adam",
+            "scheduler": "warmup_cosine",
+            "class_weight": false
+        },
+        "value": 0.8648648648648649,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 30,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.0,
+            "bidirectional": false,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "Adam",
+            "scheduler": "warmup_cosine",
+            "class_weight": false
+        },
+        "value": 0.6432432432432432,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 31,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.0,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "Adam",
+            "scheduler": "warmup_cosine",
+            "class_weight": false
+        },
+        "value": 0.6432432432432432,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 32,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.0,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "Adam",
+            "scheduler": "warmup_cosine",
+            "class_weight": false
+        },
+        "value": 0.6432432432432432,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 33,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.0,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "Adam",
+            "scheduler": "warmup_cosine",
+            "class_weight": false
+        },
+        "value": 0.6432432432432432,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 34,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.3,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": false
+        },
+        "value": 0.8648648648648649,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 35,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.3,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": false
+        },
+        "value": 0.8648648648648649,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 36,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.3,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": false
+        },
+        "value": 0.8648648648648649,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 37,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.3,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": false
+        },
+        "value": 0.8648648648648649,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 38,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 3,
+            "dropout": 0.3,
+            "bidirectional": false,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": false
+        },
+        "value": 0.8594594594594595,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 39,
+        "params": {
+            "d_hidden": 128,
+            "n_layers": 2,
+            "dropout": 0.2,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "warmup_cosine",
+            "class_weight": false
+        },
+        "value": 0.8405405405405405,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 40,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.5,
+            "bidirectional": false,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "SGD",
+            "scheduler": "step",
+            "class_weight": false
+        },
+        "value": 0.6432432432432432,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 41,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.3,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": false
+        },
+        "value": 0.8648648648648649,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 42,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.3,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": false
+        },
+        "value": 0.8648648648648649,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 43,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.3,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": false
+        },
+        "value": 0.8648648648648649,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 44,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.3,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": false
+        },
+        "value": 0.8648648648648649,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 45,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 1,
+            "dropout": 0.3,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 128,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "cosine",
+            "class_weight": false
+        },
+        "value": 0.6432432432432432,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 46,
+        "params": {
+            "d_hidden": 128,
+            "n_layers": 2,
+            "dropout": 0.0,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "none",
+            "class_weight": false
+        },
+        "value": 0.8432432432432433,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 47,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 3,
+            "dropout": 0.3,
+            "bidirectional": false,
+            "lr": 0.005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "warmup_cosine",
+            "class_weight": false
+        },
+        "value": 0.8324324324324325,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 48,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.2,
+            "bidirectional": true,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "SGD",
+            "scheduler": "none",
+            "class_weight": false
+        },
+        "value": 0.6432432432432432,
+        "state": "TrialState.COMPLETE"
+    },
+    {
+        "number": 49,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 1,
+            "dropout": 0.0,
+            "bidirectional": false,
+            "lr": 0.0001,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "step",
+            "class_weight": true
+        },
+        "value": 0.3567567567567568,
+        "state": "TrialState.COMPLETE"
+    }
+]

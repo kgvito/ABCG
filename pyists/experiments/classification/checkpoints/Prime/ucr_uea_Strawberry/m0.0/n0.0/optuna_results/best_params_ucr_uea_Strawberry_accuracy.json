@@ -1,0 +1,16 @@
+{
+    "hidden_size": 128,
+    "num_heads": 2,
+    "freq": 5.0,
+    "dropout": 0.2,
+    "temp": 0.05,
+    "lr": 0.0005,
+    "batch_size": 16,
+    "weight_decay": 1e-05,
+    "optimizer": "adam",
+    "scheduler": "cosine",
+    "best_value": 0.9513513513513514,
+    "dataset": "ucr_uea_Strawberry",
+    "metric": "accuracy",
+    "date": "2025-07-25 16:28:59"
+}

@@ -1,0 +1,27 @@
+# dataset parameters
+dataset_name: "ucr_uea"
+missing_rate: 0.0
+noise_rate: 0.0
+
+# model parameters
+n_layers: 2
+n_heads: 2
+d_ffn: 64
+dropout: 0.2
+aggregation: "mean"
+
+# training parameters
+batch_size: 256
+epochs: 50
+optimizer: "adam"
+lr: 1e-3
+num_workers: 0
+device: "cuda"
+scheduler: "none"
+patience: 10
+weight_decay: 0.0
+
+# saving parameters
+saving_path: "./checkpoints"
+model_save_name: "macho_raindrop.pyists"
+model_saving_strategy: "best"

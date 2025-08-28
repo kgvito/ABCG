@@ -1,0 +1,16 @@
+{
+    "hidden_channels": 64,
+    "num_hidden_layers": 2,
+    "input_option": "x",
+    "flow_option": "r",
+    "lr": 0.0005,
+    "batch_size": 256,
+    "weight_decay": 1e-06,
+    "optimizer": "adamw",
+    "scheduler": "linear",
+    "class_weight": true,
+    "best_value": 0.9596774193548387,
+    "dataset": "asas",
+    "metric": "accuracy",
+    "date": "2025-07-27 13:30:44"
+}

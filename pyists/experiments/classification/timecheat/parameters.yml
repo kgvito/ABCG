@@ -1,0 +1,34 @@
+# dataset parameters
+dataset_name: "ucr_uea"
+missing_rate: 0.0
+noise_rate: 0.0
+
+# model parameters
+attn_head: 2
+latent_dim: 128
+n_layers: 2
+ref_points: 128
+n_patches: 8
+dropout: 0.1
+former_factor: 1
+former_dff: 256
+former_output_attention: False
+former_layers: 3
+former_heads: 8
+former_activation: "gelu"
+
+# training parameters
+batch_size: 64
+epochs: 100
+optimizer: "adamw"
+lr: 5e-4
+num_workers: 0
+device: "cuda"
+scheduler: "none"
+patience: 10
+weight_decay: 0.0
+
+# saving parameters
+saving_path: "./checkpoints"
+model_save_name: "macho_timecheat.pyists"
+model_saving_strategy: "best"

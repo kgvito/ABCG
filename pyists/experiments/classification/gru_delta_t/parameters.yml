@@ -1,0 +1,27 @@
+# 数据集参数
+dataset_name: "ucr_uea"
+missing_rate: 0.0
+noise_rate: 0.0
+static_dim: 0
+
+# 模型参数
+model_name: "gru_delta_t"
+d_embedding: 64
+n_hidden: 64
+dropout_rate: 0.0
+
+# 训练参数
+batch_size: 64
+epochs: 100
+optimizer: "adamw"
+lr: 1e-3
+num_workers: 0
+device: "cuda"
+scheduler: "none"
+patience: 20
+weight_decay: 0.0
+
+# 保存参数
+saving_path: "./checkpoints"
+model_save_name: "macho_gru_delta_t.pyists"
+model_saving_strategy: "best"

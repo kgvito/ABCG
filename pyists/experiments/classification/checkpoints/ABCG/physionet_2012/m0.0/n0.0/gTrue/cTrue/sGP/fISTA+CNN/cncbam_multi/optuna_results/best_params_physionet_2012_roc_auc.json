@@ -1,0 +1,21 @@
+{
+    "d_model": 96,
+    "n_hidden": 96,
+    "n_layers": 2,
+    "n_heads": 1,
+    "dropout": 0.6,
+    "weight_decay": 1e-06,
+    "optimizer": "sgd",
+    "scheduler": "none",
+    "mamba_layers": 1,
+    "label_smoothing": 0.0,
+    "l2_reg": 0.001,
+    "noise_level": 0.2,
+    "class_weight": true,
+    "lr": 0.01,
+    "batch_size": 64,
+    "best_value": 0.7884584980237154,
+    "dataset": "physionet_2012",
+    "metric": "roc_auc",
+    "date": "2025-07-29 06:09:03"
+}

@@ -1,0 +1,21 @@
+{
+    "d_model": 64,
+    "n_hidden": 32,
+    "n_layers": 2,
+    "n_heads": 2,
+    "dropout": 0.2,
+    "weight_decay": 0.001,
+    "optimizer": "adamw",
+    "scheduler": "cosine",
+    "mamba_layers": 3,
+    "label_smoothing": 0.15,
+    "l2_reg": 0.0,
+    "noise_level": 0.0,
+    "class_weight": false,
+    "lr": 0.001,
+    "batch_size": 128,
+    "best_value": 0.9121212121212121,
+    "dataset": "ucr_uea_Yoga",
+    "metric": "accuracy",
+    "date": "2025-08-08 22:48:40"
+}

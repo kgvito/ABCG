@@ -1,0 +1,21 @@
+{
+    "n_phi_layers": 1,
+    "phi_width": 32,
+    "n_psi_layers": 1,
+    "psi_width": 64,
+    "dot_prod_dim": 64,
+    "n_heads": 1,
+    "max_timescale": 2000,
+    "n_positional_dims": 8,
+    "output_dims": 128,
+    "lr": 0.0005,
+    "batch_size": 16,
+    "weight_decay": 0.0,
+    "optimizer": "adam",
+    "scheduler": "none",
+    "class_weight": true,
+    "best_value": 0.9494949494949495,
+    "dataset": "ucr_uea_Strawberry",
+    "metric": "accuracy",
+    "date": "2025-08-01 19:40:57"
+}

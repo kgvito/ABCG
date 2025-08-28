@@ -1,0 +1,23 @@
+{
+    "n_nodes": 64,
+    "hidden_dim": 64,
+    "node_embed_dim": 16,
+    "pos_embed_dim": 32,
+    "num_layers": 1,
+    "dropout": 0.2,
+    "time_embed_dim": 32,
+    "num_timesteps": 100,
+    "beta_schedule": "cosine",
+    "beta_start": 1e-05,
+    "beta_end": 0.1,
+    "lr": 0.01,
+    "batch_size": 128,
+    "weight_decay": 1e-05,
+    "optimizer": "adam",
+    "scheduler": "none",
+    "class_weight": false,
+    "best_value": 0.78,
+    "dataset": "ucr_uea_ECG5000",
+    "metric": "accuracy",
+    "date": "2025-08-02 17:14:37"
+}

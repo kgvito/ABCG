@@ -1,0 +1,30 @@
+# dataset parameters
+dataset_name: "asas"
+missing_rate: 0.0
+noise_rate: 0.0
+
+# model parameters
+n_hidden: 64
+solver: 'euler'
+dropout_rate: 0.0
+# ODE solver parameters
+odeint_rtol: 1e-2
+odeint_atol: 1e-3
+# loss weight parameters
+mse_weight: 0.01
+kl_weight: 0.001
+
+# training parameters
+batch_size: 512
+epochs: 100
+optimizer: "adamw"
+lr: 1e-3
+num_workers: 0
+device: "cuda"
+patience: 10
+scheduler: "none"
+
+# saving parameters
+saving_path: "./checkpoints"
+model_save_name: "asas_latentode.pyists"
+model_saving_strategy: "best"

@@ -1,0 +1,26 @@
+# dataset parameters
+dataset_name: "ucr_uea_ECG200"
+missing_rate: 0.0
+noise_rate: 0.0
+
+# model parameters
+hidden_channels: 16
+num_hidden_layers: 1
+input_option: 'x'
+flow_option: 'n'
+
+# training parameters
+batch_size: 256
+epochs: 50
+optimizer: "adamw"
+lr: 5e-3
+num_workers: 0
+device: "cuda"
+scheduler: "none"
+patience: 10
+weight_decay: 0.0
+
+# saving parameters
+saving_path: "./checkpoints"
+model_save_name: "ECG200_dual_dynamics.pyists"
+model_saving_strategy: "best"

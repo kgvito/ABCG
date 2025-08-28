@@ -1,0 +1,32 @@
+# dataset parameters
+dataset_name: "physionet_2012"
+missing_rate: 0.0
+noise_rate: 0.0
+static_dim: 3
+
+# model parameters
+d_hidden: 128
+n_layers: 2
+dropout: 0.1
+bidirectional: True
+batch_first: True
+bias: True
+
+
+# training parameters
+batch_size: 64
+epochs: 50
+optimizer: "adamw"
+lr: 1e-3
+num_workers: 0
+device: "cuda"
+verbose: True
+class_weight: False
+scheduler: "none"
+patience: 10
+weight_decay: 0.0
+
+# saving parameters
+saving_path: "./checkpoints"
+model_save_name: "asas_rnn.pyists"
+model_saving_strategy: "best"

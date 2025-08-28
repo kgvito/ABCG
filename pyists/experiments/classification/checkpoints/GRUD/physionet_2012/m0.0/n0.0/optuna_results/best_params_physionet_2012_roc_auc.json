@@ -1,0 +1,13 @@
+{
+    "hidden_size": 64,
+    "dropout": 0.3,
+    "lr": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0.0001,
+    "optimizer": "adam",
+    "scheduler": "cosine",
+    "best_value": 0.8001972591362126,
+    "dataset": "physionet_2012",
+    "metric": "roc_auc",
+    "date": "2025-07-24 12:39:42"
+}

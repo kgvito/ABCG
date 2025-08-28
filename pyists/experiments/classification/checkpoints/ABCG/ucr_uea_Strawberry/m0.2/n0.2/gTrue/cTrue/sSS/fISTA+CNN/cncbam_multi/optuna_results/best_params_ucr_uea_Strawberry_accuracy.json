@@ -1,0 +1,21 @@
+{
+    "d_model": 16,
+    "n_hidden": 96,
+    "n_layers": 3,
+    "n_heads": 4,
+    "dropout": 0.1,
+    "weight_decay": 1e-06,
+    "optimizer": "adamw",
+    "scheduler": "linear",
+    "mamba_layers": 4,
+    "label_smoothing": 0.0,
+    "l2_reg": 0.01,
+    "noise_level": 0.0,
+    "class_weight": true,
+    "lr": 0.005,
+    "batch_size": 64,
+    "best_value": 0.8080808080808081,
+    "dataset": "ucr_uea_Strawberry",
+    "metric": "accuracy",
+    "date": "2025-08-04 20:56:02"
+}

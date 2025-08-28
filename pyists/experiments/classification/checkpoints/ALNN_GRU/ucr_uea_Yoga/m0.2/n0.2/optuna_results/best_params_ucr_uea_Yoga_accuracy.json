@@ -1,0 +1,19 @@
+{
+    "max_time": 24.0,
+    "type_distance": "squared",
+    "init_time": 0.2,
+    "time_interval": 0.01,
+    "gru_unit": 256,
+    "gru_dropout": 0.1,
+    "pseudo_latent_dropout": 0.3,
+    "lr": 0.001,
+    "batch_size": 128,
+    "optimizer": "sgd",
+    "weight_decay": 0.0,
+    "scheduler": "cosine",
+    "class_weight": false,
+    "best_value": 0.5424242424242425,
+    "dataset": "ucr_uea_Yoga",
+    "metric": "accuracy",
+    "date": "2025-08-06 23:30:20"
+}

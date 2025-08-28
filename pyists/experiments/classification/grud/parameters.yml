@@ -1,0 +1,26 @@
+# dataset parameters
+dataset: "physionet_2012"
+missing_rate: 0.0
+noise_rate: 0.0
+static_dim: 0
+
+# model parameters
+hidden_size: 32
+dropout: 0.2
+
+
+# training parameters
+batch_size: 128
+epochs: 50
+optimizer: "adamw"
+lr: 1e-3
+num_workers: 0
+device: "cuda"
+scheduler: "none"
+patience: 10
+weight_decay: 0.0
+
+
+# saving parameters
+saving_path: "./checkpoints"
+model_saving_strategy: "best"

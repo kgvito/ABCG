@@ -1,0 +1,16 @@
+{
+    "hidden_channels": 32,
+    "num_hidden_layers": 2,
+    "input_option": "x",
+    "flow_option": "g",
+    "lr": 0.0001,
+    "batch_size": 128,
+    "weight_decay": 0.001,
+    "optimizer": "sgd",
+    "scheduler": "none",
+    "class_weight": true,
+    "best_value": 0.6767676767676768,
+    "dataset": "ucr_uea_Strawberry",
+    "metric": "accuracy",
+    "date": "2025-08-01 14:03:35"
+}

@@ -1,0 +1,44 @@
+# dataset parameters
+dataset_name: "ucr_uea"
+missing_rate: 0.0
+noise_rate: 0.0
+static_dim: 0
+
+# model parameters
+latent_dim: 20
+hidden_dim: 128
+hidden_layers: 3
+odenet: "concat"
+activation: "ELU"
+final_activation: "Tanh"
+ode_solver: "dopri5"
+solver_step: 0.05
+atol: 1e-4
+rtol: 1e-3
+flow_layers: 2
+time_net: "TimeTanh"
+time_hidden_dim: 8
+obsrv_std: 0.01
+prior_mu: 0.0
+prior_std: 1.0
+combine_methods: "average"
+kl_coef: 1.0
+ratio_zz: 0.
+ivp_solver: "resnetflow"
+classifier_input: 'z0'
+
+# training parameters
+batch_size: 128
+epochs: 100
+optimizer: "adamw"
+lr: 1e-3
+num_workers: 0
+device: "cuda"
+scheduler: "none"
+patience: 20
+weight_decay: 0.0
+
+# saving parameters
+saving_path: "./checkpoints"
+model_save_name: "macho_ivp_vae.pyists"
+model_saving_strategy: "best"

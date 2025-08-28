@@ -1,0 +1,1002 @@
+[
+    {
+        "number": 0,
+        "params": {
+            "n_layers": 2,
+            "d_model": 256,
+            "n_heads": 4,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 128,
+            "dropout": 0.3,
+            "attn_dropout": 0.2,
+            "lr": 0.001,
+            "batch_size": 256,
+            "weight_decay": 1e-06,
+            "optimizer": "Adam",
+            "scheduler": "step"
+        },
+        "value": 0.5792151162790697,
+        "state": "1"
+    },
+    {
+        "number": 1,
+        "params": {
+            "n_layers": 2,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 128,
+            "d_v": 32,
+            "d_ffn": 128,
+            "dropout": 0.1,
+            "attn_dropout": 0.1,
+            "lr": 0.01,
+            "batch_size": 64,
+            "weight_decay": 0.0001,
+            "optimizer": "AdamW",
+            "scheduler": "step"
+        },
+        "value": 0.432672342192691,
+        "state": "1"
+    },
+    {
+        "number": 2,
+        "params": {
+            "n_layers": 3,
+            "d_model": 128,
+            "n_heads": 4,
+            "d_k": 64,
+            "d_v": 32,
+            "d_ffn": 128,
+            "dropout": 0.0,
+            "attn_dropout": 0.1,
+            "lr": 0.005,
+            "batch_size": 256,
+            "weight_decay": 1e-05,
+            "optimizer": "Adam",
+            "scheduler": "none"
+        },
+        "value": 0.5462001661129569,
+        "state": "1"
+    },
+    {
+        "number": 3,
+        "params": {
+            "n_layers": 1,
+            "d_model": 256,
+            "n_heads": 4,
+            "d_k": 32,
+            "d_v": 128,
+            "d_ffn": 256,
+            "dropout": 0.0,
+            "attn_dropout": 0.3,
+            "lr": 0.0005,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "linear"
+        },
+        "value": 0.7822882059800665,
+        "state": "1"
+    },
+    {
+        "number": 4,
+        "params": {
+            "n_layers": 1,
+            "d_model": 64,
+            "n_heads": 4,
+            "d_k": 32,
+            "d_v": 64,
+            "d_ffn": 128,
+            "dropout": 0.5,
+            "attn_dropout": 0.2,
+            "lr": 0.01,
+            "batch_size": 32,
+            "weight_decay": 1e-05,
+            "optimizer": "SGD",
+            "scheduler": "warmup_cosine"
+        },
+        "value": 0.7560735049833888,
+        "state": "1"
+    },
+    {
+        "number": 5,
+        "params": {
+            "n_layers": 1,
+            "d_model": 64,
+            "n_heads": 2,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 128,
+            "dropout": 0.1,
+            "attn_dropout": 0.1,
+            "lr": 0.0001,
+            "batch_size": 256,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "warmup_cosine"
+        },
+        "value": 0.7936046511627908,
+        "state": "1"
+    },
+    {
+        "number": 6,
+        "params": {
+            "n_layers": 3,
+            "d_model": 128,
+            "n_heads": 4,
+            "d_k": 128,
+            "d_v": 32,
+            "d_ffn": 128,
+            "dropout": 0.0,
+            "attn_dropout": 0.2,
+            "lr": 0.001,
+            "batch_size": 256,
+            "weight_decay": 0.0001,
+            "optimizer": "Adam",
+            "scheduler": "warmup_cosine"
+        },
+        "value": 0.7789659468438538,
+        "state": "1"
+    },
+    {
+        "number": 7,
+        "params": {
+            "n_layers": 2,
+            "d_model": 64,
+            "n_heads": 4,
+            "d_k": 64,
+            "d_v": 64,
+            "d_ffn": 128,
+            "dropout": 0.2,
+            "attn_dropout": 0.3,
+            "lr": 0.005,
+            "batch_size": 64,
+            "weight_decay": 0.001,
+            "optimizer": "SGD",
+            "scheduler": "none"
+        },
+        "value": 0.7231623754152824,
+        "state": "1"
+    },
+    {
+        "number": 8,
+        "params": {
+            "n_layers": 3,
+            "d_model": 256,
+            "n_heads": 4,
+            "d_k": 32,
+            "d_v": 64,
+            "d_ffn": 512,
+            "dropout": 0.0,
+            "attn_dropout": 0.2,
+            "lr": 0.01,
+            "batch_size": 256,
+            "weight_decay": 1e-05,
+            "optimizer": "AdamW",
+            "scheduler": "warmup_cosine"
+        },
+        "value": 0.5004671926910299,
+        "state": "1"
+    },
+    {
+        "number": 9,
+        "params": {
+            "n_layers": 3,
+            "d_model": 256,
+            "n_heads": 2,
+            "d_k": 64,
+            "d_v": 32,
+            "d_ffn": 512,
+            "dropout": 0.2,
+            "attn_dropout": 0.2,
+            "lr": 0.0001,
+            "batch_size": 32,
+            "weight_decay": 1e-05,
+            "optimizer": "AdamW",
+            "scheduler": "warmup_cosine"
+        },
+        "value": 0.7925664451827242,
+        "state": "1"
+    },
+    {
+        "number": 10,
+        "params": {
+            "n_layers": 4,
+            "d_model": 64,
+            "n_heads": 2,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 256,
+            "dropout": 0.1,
+            "attn_dropout": 0.5,
+            "lr": 0.0001,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "cosine"
+        },
+        "value": 0.8008201827242525,
+        "state": "1"
+    },
+    {
+        "number": 11,
+        "params": {
+            "n_layers": 4,
+            "d_model": 64,
+            "n_heads": 2,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 256,
+            "dropout": 0.1,
+            "attn_dropout": 0.5,
+            "lr": 0.0001,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "cosine"
+        },
+        "value": 0.8008201827242525,
+        "state": "1"
+    },
+    {
+        "number": 12,
+        "params": {
+            "n_layers": 4,
+            "d_model": 64,
+            "n_heads": 2,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 256,
+            "dropout": 0.1,
+            "attn_dropout": 0.5,
+            "lr": 0.0001,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "cosine"
+        },
+        "value": 0.8008201827242525,
+        "state": "1"
+    },
+    {
+        "number": 13,
+        "params": {
+            "n_layers": 4,
+            "d_model": 64,
+            "n_heads": 2,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 256,
+            "dropout": 0.1,
+            "attn_dropout": 0.5,
+            "lr": 0.0001,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "cosine"
+        },
+        "value": 0.8008201827242525,
+        "state": "1"
+    },
+    {
+        "number": 14,
+        "params": {
+            "n_layers": 4,
+            "d_model": 64,
+            "n_heads": 2,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 256,
+            "dropout": 0.1,
+            "attn_dropout": 0.0,
+            "lr": 0.0001,
+            "batch_size": 128,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "cosine"
+        },
+        "value": 0.7998338870431894,
+        "state": "1"
+    },
+    {
+        "number": 15,
+        "params": {
+            "n_layers": 4,
+            "d_model": 64,
+            "n_heads": 8,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 256,
+            "dropout": 0.5,
+            "attn_dropout": 0.5,
+            "lr": 0.0001,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "SGD",
+            "scheduler": "cosine"
+        },
+        "value": 0.5539867109634552,
+        "state": "1"
+    },
+    {
+        "number": 16,
+        "params": {
+            "n_layers": 4,
+            "d_model": 64,
+            "n_heads": 2,
+            "d_k": 128,
+            "d_v": 128,
+            "d_ffn": 256,
+            "dropout": 0.3,
+            "attn_dropout": 0.5,
+            "lr": 0.0005,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "cosine"
+        },
+        "value": 0.7956810631229236,
+        "state": "1"
+    },
+    {
+        "number": 17,
+        "params": {
+            "n_layers": 4,
+            "d_model": 128,
+            "n_heads": 2,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 256,
+            "dropout": 0.1,
+            "attn_dropout": 0.5,
+            "lr": 0.0001,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "linear"
+        },
+        "value": 0.8151474252491694,
+        "state": "1"
+    },
+    {
+        "number": 18,
+        "params": {
+            "n_layers": 4,
+            "d_model": 128,
+            "n_heads": 2,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 256,
+            "dropout": 0.1,
+            "attn_dropout": 0.0,
+            "lr": 0.0001,
+            "batch_size": 128,
+            "weight_decay": 0.001,
+            "optimizer": "Adam",
+            "scheduler": "linear"
+        },
+        "value": 0.7905419435215947,
+        "state": "1"
+    },
+    {
+        "number": 19,
+        "params": {
+            "n_layers": 4,
+            "d_model": 128,
+            "n_heads": 8,
+            "d_k": 32,
+            "d_v": 128,
+            "d_ffn": 512,
+            "dropout": 0.1,
+            "attn_dropout": 0.5,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.0001,
+            "optimizer": "SGD",
+            "scheduler": "linear"
+        },
+        "value": 0.6441029900332226,
+        "state": "1"
+    },
+    {
+        "number": 20,
+        "params": {
+            "n_layers": 4,
+            "d_model": 128,
+            "n_heads": 2,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 256,
+            "dropout": 0.5,
+            "attn_dropout": 0.5,
+            "lr": 0.001,
+            "batch_size": 32,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "linear"
+        },
+        "value": 0.5551287375415282,
+        "state": "1"
+    },
+    {
+        "number": 21,
+        "params": {
+            "n_layers": 4,
+            "d_model": 128,
+            "n_heads": 2,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 256,
+            "dropout": 0.1,
+            "attn_dropout": 0.5,
+            "lr": 0.0001,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "cosine"
+        },
+        "value": 0.8008201827242525,
+        "state": "1"
+    },
+    {
+        "number": 22,
+        "params": {
+            "n_layers": 4,
+            "d_model": 64,
+            "n_heads": 2,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 256,
+            "dropout": 0.1,
+            "attn_dropout": 0.5,
+            "lr": 0.0001,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "cosine"
+        },
+        "value": 0.8008201827242525,
+        "state": "1"
+    },
+    {
+        "number": 23,
+        "params": {
+            "n_layers": 4,
+            "d_model": 64,
+            "n_heads": 2,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 256,
+            "dropout": 0.1,
+            "attn_dropout": 0.5,
+            "lr": 0.0001,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "linear"
+        },
+        "value": 0.8151474252491694,
+        "state": "1"
+    },
+    {
+        "number": 24,
+        "params": {
+            "n_layers": 4,
+            "d_model": 128,
+            "n_heads": 2,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 256,
+            "dropout": 0.1,
+            "attn_dropout": 0.5,
+            "lr": 0.005,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "linear"
+        },
+        "value": 0.5194144518272424,
+        "state": "1"
+    },
+    {
+        "number": 25,
+        "params": {
+            "n_layers": 4,
+            "d_model": 64,
+            "n_heads": 2,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 256,
+            "dropout": 0.2,
+            "attn_dropout": 0.0,
+            "lr": 0.0001,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "linear"
+        },
+        "value": 0.8068936877076411,
+        "state": "1"
+    },
+    {
+        "number": 26,
+        "params": {
+            "n_layers": 4,
+            "d_model": 128,
+            "n_heads": 8,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 512,
+            "dropout": 0.2,
+            "attn_dropout": 0.0,
+            "lr": 0.0001,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "linear"
+        },
+        "value": 0.7981208471760797,
+        "state": "1"
+    },
+    {
+        "number": 27,
+        "params": {
+            "n_layers": 1,
+            "d_model": 64,
+            "n_heads": 2,
+            "d_k": 128,
+            "d_v": 64,
+            "d_ffn": 256,
+            "dropout": 0.2,
+            "attn_dropout": 0.0,
+            "lr": 0.0001,
+            "batch_size": 128,
+            "weight_decay": 0.001,
+            "optimizer": "AdamW",
+            "scheduler": "linear"
+        },
+        "value": 0.7883617109634551,
+        "state": "1"
+    },
+    {
+        "number": 28,
+        "params": {
+            "n_layers": 2,
+            "d_model": 64,
+            "n_heads": 2,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 256,
+            "dropout": 0.2,
+            "attn_dropout": 0.0,
+            "lr": 0.0001,
+            "batch_size": 64,
+            "weight_decay": 0.0001,
+            "optimizer": "Adam",
+            "scheduler": "linear"
+        },
+        "value": 0.7991590531561461,
+        "state": "1"
+    },
+    {
+        "number": 29,
+        "params": {
+            "n_layers": 2,
+            "d_model": 128,
+            "n_heads": 2,
+            "d_k": 32,
+            "d_v": 32,
+            "d_ffn": 256,
+            "dropout": 0.3,
+            "attn_dropout": 0.3,
+            "lr": 0.001,
+            "batch_size": 32,
+            "weight_decay": 1e-06,
+            "optimizer": "SGD",
+            "scheduler": "step"
+        },
+        "value": 0.45992524916943517,
+        "state": "1"
+    },
+    {
+        "number": 30,
+        "params": {
+            "n_layers": 4,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 512,
+            "dropout": 0.3,
+            "attn_dropout": 0.0,
+            "lr": 0.0005,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "Adam",
+            "scheduler": "linear"
+        },
+        "value": 0.8110465116279071,
+        "state": "1"
+    },
+    {
+        "number": 31,
+        "params": {
+            "n_layers": 4,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 512,
+            "dropout": 0.3,
+            "attn_dropout": 0.0,
+            "lr": 0.0005,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "Adam",
+            "scheduler": "linear"
+        },
+        "value": 0.8110465116279071,
+        "state": "1"
+    },
+    {
+        "number": 32,
+        "params": {
+            "n_layers": 4,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 512,
+            "dropout": 0.3,
+            "attn_dropout": 0.0,
+            "lr": 0.0005,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "Adam",
+            "scheduler": "linear"
+        },
+        "value": 0.8110465116279071,
+        "state": "1"
+    },
+    {
+        "number": 33,
+        "params": {
+            "n_layers": 4,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 512,
+            "dropout": 0.3,
+            "attn_dropout": 0.0,
+            "lr": 0.0005,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "Adam",
+            "scheduler": "step"
+        },
+        "value": 0.5209717607973422,
+        "state": "1"
+    },
+    {
+        "number": 34,
+        "params": {
+            "n_layers": 4,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 512,
+            "dropout": 0.3,
+            "attn_dropout": 0.0,
+            "lr": 0.0005,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "Adam",
+            "scheduler": "linear"
+        },
+        "value": 0.8110465116279071,
+        "state": "1"
+    },
+    {
+        "number": 35,
+        "params": {
+            "n_layers": 2,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 512,
+            "dropout": 0.3,
+            "attn_dropout": 0.1,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 1e-05,
+            "optimizer": "Adam",
+            "scheduler": "none"
+        },
+        "value": 0.7956291528239202,
+        "state": "1"
+    },
+    {
+        "number": 36,
+        "params": {
+            "n_layers": 1,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 512,
+            "dropout": 0.3,
+            "attn_dropout": 0.1,
+            "lr": 0.0005,
+            "batch_size": 256,
+            "weight_decay": 0.0001,
+            "optimizer": "Adam",
+            "scheduler": "linear"
+        },
+        "value": 0.793656561461794,
+        "state": "1"
+    },
+    {
+        "number": 37,
+        "params": {
+            "n_layers": 3,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 512,
+            "dropout": 0.3,
+            "attn_dropout": 0.3,
+            "lr": 0.01,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "Adam",
+            "scheduler": "linear"
+        },
+        "value": 0.4795732973421927,
+        "state": "1"
+    },
+    {
+        "number": 38,
+        "params": {
+            "n_layers": 4,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 128,
+            "dropout": 0.3,
+            "attn_dropout": 0.0,
+            "lr": 0.0005,
+            "batch_size": 32,
+            "weight_decay": 1e-06,
+            "optimizer": "Adam",
+            "scheduler": "linear"
+        },
+        "value": 0.5906353820598006,
+        "state": "1"
+    },
+    {
+        "number": 39,
+        "params": {
+            "n_layers": 1,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 32,
+            "d_ffn": 512,
+            "dropout": 0.0,
+            "attn_dropout": 0.1,
+            "lr": 0.005,
+            "batch_size": 256,
+            "weight_decay": 1e-05,
+            "optimizer": "Adam",
+            "scheduler": "none"
+        },
+        "value": 0.5100705980066444,
+        "state": "1"
+    },
+    {
+        "number": 40,
+        "params": {
+            "n_layers": 3,
+            "d_model": 256,
+            "n_heads": 4,
+            "d_k": 32,
+            "d_v": 128,
+            "d_ffn": 512,
+            "dropout": 0.5,
+            "attn_dropout": 0.2,
+            "lr": 0.01,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "Adam",
+            "scheduler": "step"
+        },
+        "value": 0.5317950581395349,
+        "state": "1"
+    },
+    {
+        "number": 41,
+        "params": {
+            "n_layers": 4,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 512,
+            "dropout": 0.3,
+            "attn_dropout": 0.0,
+            "lr": 0.0005,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "Adam",
+            "scheduler": "linear"
+        },
+        "value": 0.8110465116279071,
+        "state": "1"
+    },
+    {
+        "number": 42,
+        "params": {
+            "n_layers": 4,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 512,
+            "dropout": 0.3,
+            "attn_dropout": 0.0,
+            "lr": 0.0005,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "Adam",
+            "scheduler": "linear"
+        },
+        "value": 0.8110465116279071,
+        "state": "1"
+    },
+    {
+        "number": 43,
+        "params": {
+            "n_layers": 4,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 512,
+            "dropout": 0.3,
+            "attn_dropout": 0.0,
+            "lr": 0.0005,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "Adam",
+            "scheduler": "linear"
+        },
+        "value": 0.8110465116279071,
+        "state": "1"
+    },
+    {
+        "number": 44,
+        "params": {
+            "n_layers": 4,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 128,
+            "dropout": 0.3,
+            "attn_dropout": 0.0,
+            "lr": 0.0005,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "Adam",
+            "scheduler": "linear"
+        },
+        "value": 0.7800560631229235,
+        "state": "1"
+    },
+    {
+        "number": 45,
+        "params": {
+            "n_layers": 4,
+            "d_model": 256,
+            "n_heads": 4,
+            "d_k": 64,
+            "d_v": 32,
+            "d_ffn": 512,
+            "dropout": 0.0,
+            "attn_dropout": 0.3,
+            "lr": 0.001,
+            "batch_size": 128,
+            "weight_decay": 0.001,
+            "optimizer": "Adam",
+            "scheduler": "linear"
+        },
+        "value": 0.7213455149501661,
+        "state": "1"
+    },
+    {
+        "number": 46,
+        "params": {
+            "n_layers": 4,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 512,
+            "dropout": 0.3,
+            "attn_dropout": 0.2,
+            "lr": 0.0005,
+            "batch_size": 256,
+            "weight_decay": 1e-06,
+            "optimizer": "SGD",
+            "scheduler": "warmup_cosine"
+        },
+        "value": 0.46018480066445183,
+        "state": "1"
+    },
+    {
+        "number": 47,
+        "params": {
+            "n_layers": 2,
+            "d_model": 128,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 128,
+            "dropout": 0.1,
+            "attn_dropout": 0.0,
+            "lr": 0.0005,
+            "batch_size": 64,
+            "weight_decay": 0.0001,
+            "optimizer": "Adam",
+            "scheduler": "linear"
+        },
+        "value": 0.7913205980066444,
+        "state": "1"
+    },
+    {
+        "number": 48,
+        "params": {
+            "n_layers": 3,
+            "d_model": 256,
+            "n_heads": 4,
+            "d_k": 32,
+            "d_v": 32,
+            "d_ffn": 512,
+            "dropout": 0.3,
+            "attn_dropout": 0.5,
+            "lr": 0.01,
+            "batch_size": 128,
+            "weight_decay": 1e-05,
+            "optimizer": "Adam",
+            "scheduler": "none"
+        },
+        "value": 0.548017026578073,
+        "state": "1"
+    },
+    {
+        "number": 49,
+        "params": {
+            "n_layers": 4,
+            "d_model": 256,
+            "n_heads": 8,
+            "d_k": 64,
+            "d_v": 128,
+            "d_ffn": 512,
+            "dropout": 0.1,
+            "attn_dropout": 0.0,
+            "lr": 0.005,
+            "batch_size": 128,
+            "weight_decay": 1e-06,
+            "optimizer": "AdamW",
+            "scheduler": "linear"
+        },
+        "value": 0.5153654485049834,
+        "state": "1"
+    }
+]

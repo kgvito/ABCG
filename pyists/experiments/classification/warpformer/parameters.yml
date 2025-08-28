@@ -1,0 +1,40 @@
+# dataset parameters
+dataset_name: "physionet_2012"
+missing_rate: 0.0
+noise_rate: 0.0
+static_dim: 9
+
+# model parameters
+d_model: 32
+n_hidden: 32
+n_layers: 2
+n_head: 1
+d_k: 8
+d_v: 8
+dropout: 0.0
+task: 'physio'
+warp_num: '0_0.2_1.2'
+remove_rep: None
+warpfunc: 'l2'
+warpact: 'relu'
+nonneg_trans: 'sigmoid'
+median_len: 72
+
+
+# training parameters
+batch_size: 32
+epochs: 50
+optimizer: "adamw"
+lr: 1e-3
+num_workers: 0
+device: "cuda"
+patience: 10
+scheduler: "none"
+weight_decay: 0.0
+
+# saving parameters
+saving_path: "./checkpoints"
+model_save_name: "physionet_2012_warpformer.pyists"
+model_saving_strategy: "best"
+
+

@@ -1,0 +1,16 @@
+{
+    "n_layers": 2,
+    "ref_points": 64,
+    "hours_look_ahead": 6,
+    "hid": 64,
+    "lr": 0.001,
+    "batch_size": 32,
+    "weight_decay": 1e-05,
+    "optimizer": "adamw",
+    "scheduler": "cosine",
+    "class_weight": true,
+    "best_value": 0.7546200166112956,
+    "dataset": "physionet_2012",
+    "metric": "roc_auc",
+    "date": "2025-07-23 16:24:59"
+}

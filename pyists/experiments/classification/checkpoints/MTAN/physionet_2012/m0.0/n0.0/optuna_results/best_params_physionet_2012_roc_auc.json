@@ -1,0 +1,23 @@
+{
+    "latent_dim": 16,
+    "rec_hidden": 192,
+    "gen_hidden": 256,
+    "n_heads": 2,
+    "embed_time": 32,
+    "noisy_std": 0.1,
+    "k_iwae": 1,
+    "alpha": 10.0,
+    "dropout": 0.2,
+    "learn_emb": true,
+    "norm": true,
+    "kl": false,
+    "lr": 0.0005,
+    "batch_size": 16,
+    "weight_decay": 0.001,
+    "optimizer": "AdamW",
+    "scheduler": "none",
+    "best_value": 0.7928779069767442,
+    "dataset": "physionet_2012",
+    "metric": "roc_auc",
+    "date": "2025-07-21 06:45:23"
+}

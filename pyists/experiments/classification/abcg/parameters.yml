@@ -1,0 +1,51 @@
+# dataset parameters
+dataset: "asas"
+missing_rate: 0.0
+noise_rate: 0.0
+static_dim: 9
+
+# p12:{'d_model': 128, 'n_hidden': 64, 'n_layers': 1, 'n_heads': 4, 'bias': True, 'activate': 'gelu', 'dropout': 0.7, 'batch_size': 64, 'weight_decay': 0.0, 'optimizer': 'sgd', 'scheduler': 'warmup_cosine', 'mamba_layers': 4, 'label_smoothing': 0.1, 'l2_reg': 0.08, 'feature_dropout': 0.1, 'noise_level': 0.45, 'class_weight': False, 'lr': 0.005}
+
+# model parameters
+
+d_model: 64  # asas-64/linear-64/macho-64/phy2012-64/ecg-64/yoga-64
+n_hidden: 32  # asas-64/linear-64/macho-64/phy2012-64/ecg-32/yoga-32
+n_layers: 2  # asas-2/linear-2/macho-1/phy2012-2/ecg-2/yoga-2
+n_heads: 2  # asas-2/linear-2/macho-2/phy2012-2/ecg-2/yoga-2
+kernel_size: 15 
+stride: 1
+groups: 1
+activate: "gelu"
+dropout: 0.2  # asas-0.2/linear-0.2/macho-0.2/phy2012-0.2/str-0.3/yoga-0.2
+label_smoothing: 0.0  # asas-0.0/linear-0.0/macho-0.05/phy2012-0.2/str-0.0/yoga-0.15
+mamba_layers: 2
+time_activate: "sin"
+cnn_type: "cbam_multi"
+fusion_type: "ISTA+CNN"
+smooth_func: "SS"
+smooth_type: "fusion"
+l2_reg: 0.0  # asas-0.001/linear-0.001/macho-0.005/phy2012-0.001/str-0.005/yoga-0.0
+feature_dropout: 0. 
+noise_level: 0.0  # asas-0.02/linear-0.02/macho-0.02/phy2012-0.02/str-0.0/yoga-0.0
+encoder_type: "mamba"
+t_embedding_type: "timevector"
+gate_type: "attention"
+
+# class_weight: asas True/linear False/macho False/phy2012 False
+
+# training parameters
+batch_size: 100  # asas-32/linear-128/macho-128/phy2012-32/str-64/yoga-128
+epochs: 200
+optimizer: "adamw"
+scheduler: "warmup_cosine"
+# scheduler: "none"
+lr: 5e-4  # asas-5e-4/linear-5e-4/macho-5e-4/phy2012-5e-4/str-1e-3/yoga-1e-3
+num_workers: 0
+device: "cuda"
+patience: 50 
+weight_decay: 0.0001  # asas-0.0001/linear-0.0001/macho-0.0005/phy2012-0.0001
+warmup_ratio: 0.1  # asas-0.1/linear-0.1/macho-0.1/phy2012-0.1
+
+# saving parameters
+saving_path: "./checkpoints"
+model_saving_strategy: "best"

@@ -1,0 +1,31 @@
+# dataset parameters
+dataset_name: "ucr_uea"
+missing_rate: 0.0
+noise_rate: 0.0
+
+# model parameters
+n_phi_layers: 1
+phi_width: 4
+n_psi_layers: 1
+psi_width: 4
+dot_prod_dim: 128
+n_heads: 4
+max_timescale: 1.0
+n_positional_dims: 2
+output_dims: 128
+
+# training parameters
+batch_size: 256
+epochs: 300
+optimizer: "adamw"
+lr: 1e-3
+num_workers: 0
+device: "cuda"
+scheduler: "none"
+patience: 30
+weight_decay: 0.0
+
+# saving parameters
+saving_path: "./checkpoints"
+model_save_name: "macho_seft.pyists"
+model_saving_strategy: "best"

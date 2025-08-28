@@ -1,0 +1,342 @@
+[
+    {
+        "number": 0,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 2,
+            "dropout": 0.25,
+            "bidirectional": true,
+            "batch_size": 256,
+            "lr": 0.01,
+            "optimizer": "sgd",
+            "scheduler": "none",
+            "weight_decay": 0.0001,
+            "class_weight": false
+        },
+        "value": 0.653187292358804,
+        "state": "1"
+    },
+    {
+        "number": 1,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 1,
+            "dropout": 0.2,
+            "bidirectional": true,
+            "batch_size": 64,
+            "lr": 0.001,
+            "optimizer": "adam",
+            "scheduler": "step",
+            "weight_decay": 0.0001,
+            "class_weight": false
+        },
+        "value": 0.5755813953488372,
+        "state": "1"
+    },
+    {
+        "number": 2,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 2,
+            "dropout": 0.2,
+            "bidirectional": false,
+            "batch_size": 64,
+            "lr": 0.0001,
+            "optimizer": "adam",
+            "scheduler": "none",
+            "weight_decay": 0.01,
+            "class_weight": false
+        },
+        "value": 0.7662998338870433,
+        "state": "1"
+    },
+    {
+        "number": 3,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 2,
+            "dropout": 0.05,
+            "bidirectional": false,
+            "batch_size": 256,
+            "lr": 0.0005,
+            "optimizer": "sgd",
+            "scheduler": "cosine",
+            "weight_decay": 0.0001,
+            "class_weight": false
+        },
+        "value": 0.5463039867109635,
+        "state": "1"
+    },
+    {
+        "number": 4,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 1,
+            "dropout": 0.1,
+            "bidirectional": true,
+            "batch_size": 32,
+            "lr": 0.0001,
+            "optimizer": "sgd",
+            "scheduler": "step",
+            "weight_decay": 0.0001,
+            "class_weight": false
+        },
+        "value": 0.4988839285714286,
+        "state": "1"
+    },
+    {
+        "number": 5,
+        "params": {
+            "d_hidden": 128,
+            "n_layers": 3,
+            "dropout": 0.4,
+            "bidirectional": true,
+            "batch_size": 256,
+            "lr": 0.005,
+            "optimizer": "adamw",
+            "scheduler": "step",
+            "weight_decay": 0.0,
+            "class_weight": true
+        },
+        "value": 0.731000830564784,
+        "state": "1"
+    },
+    {
+        "number": 6,
+        "params": {
+            "d_hidden": 128,
+            "n_layers": 2,
+            "dropout": 0.25,
+            "bidirectional": true,
+            "batch_size": 128,
+            "lr": 0.0001,
+            "optimizer": "adam",
+            "scheduler": "none",
+            "weight_decay": 0.0001,
+            "class_weight": true
+        },
+        "value": 0.7638081395348837,
+        "state": "1"
+    },
+    {
+        "number": 7,
+        "params": {
+            "d_hidden": 128,
+            "n_layers": 3,
+            "dropout": 0.25,
+            "bidirectional": true,
+            "batch_size": 64,
+            "lr": 0.0005,
+            "optimizer": "sgd",
+            "scheduler": "step",
+            "weight_decay": 0.001,
+            "class_weight": true
+        },
+        "value": 0.48006644518272423,
+        "state": "1"
+    },
+    {
+        "number": 8,
+        "params": {
+            "d_hidden": 64,
+            "n_layers": 2,
+            "dropout": 0.4,
+            "bidirectional": false,
+            "batch_size": 256,
+            "lr": 0.0005,
+            "optimizer": "adamw",
+            "scheduler": "cosine",
+            "weight_decay": 0.0,
+            "class_weight": true
+        },
+        "value": 0.7691029900332227,
+        "state": "1"
+    },
+    {
+        "number": 9,
+        "params": {
+            "d_hidden": 128,
+            "n_layers": 1,
+            "dropout": 0.15000000000000002,
+            "bidirectional": true,
+            "batch_size": 64,
+            "lr": 0.01,
+            "optimizer": "adamw",
+            "scheduler": "cosine",
+            "weight_decay": 0.0,
+            "class_weight": false
+        },
+        "value": 0.7464700996677741,
+        "state": "1"
+    },
+    {
+        "number": 10,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.5,
+            "bidirectional": false,
+            "batch_size": 32,
+            "lr": 0.0005,
+            "optimizer": "adamw",
+            "scheduler": "linear",
+            "weight_decay": 1e-06,
+            "class_weight": true
+        },
+        "value": 0.7705564784053157,
+        "state": "1"
+    },
+    {
+        "number": 11,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.5,
+            "bidirectional": false,
+            "batch_size": 32,
+            "lr": 0.0005,
+            "optimizer": "adamw",
+            "scheduler": "linear",
+            "weight_decay": 1e-06,
+            "class_weight": true
+        },
+        "value": 0.7705564784053157,
+        "state": "1"
+    },
+    {
+        "number": 12,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.5,
+            "bidirectional": false,
+            "batch_size": 32,
+            "lr": 0.0005,
+            "optimizer": "adamw",
+            "scheduler": "linear",
+            "weight_decay": 1e-06,
+            "class_weight": true
+        },
+        "value": 0.7705564784053157,
+        "state": "1"
+    },
+    {
+        "number": 13,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.5,
+            "bidirectional": false,
+            "batch_size": 32,
+            "lr": 0.0005,
+            "optimizer": "adamw",
+            "scheduler": "linear",
+            "weight_decay": 1e-06,
+            "class_weight": true
+        },
+        "value": 0.7705564784053157,
+        "state": "1"
+    },
+    {
+        "number": 14,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 2,
+            "dropout": 0.4,
+            "bidirectional": false,
+            "batch_size": 32,
+            "lr": 0.005,
+            "optimizer": "adamw",
+            "scheduler": "linear",
+            "weight_decay": 1e-06,
+            "class_weight": true
+        },
+        "value": 0.784468438538206,
+        "state": "1"
+    },
+    {
+        "number": 15,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 3,
+            "dropout": 0.4,
+            "bidirectional": false,
+            "batch_size": 32,
+            "lr": 0.005,
+            "optimizer": "adamw",
+            "scheduler": "linear",
+            "weight_decay": 1e-05,
+            "class_weight": true
+        },
+        "value": 0.7828592192691031,
+        "state": "1"
+    },
+    {
+        "number": 16,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 3,
+            "dropout": 0.35000000000000003,
+            "bidirectional": false,
+            "batch_size": 128,
+            "lr": 0.005,
+            "optimizer": "adamw",
+            "scheduler": "linear",
+            "weight_decay": 1e-05,
+            "class_weight": true
+        },
+        "value": 0.8013392857142858,
+        "state": "1"
+    },
+    {
+        "number": 17,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 3,
+            "dropout": 0.35000000000000003,
+            "bidirectional": false,
+            "batch_size": 128,
+            "lr": 0.005,
+            "optimizer": "adamw",
+            "scheduler": "linear",
+            "weight_decay": 1e-05,
+            "class_weight": true
+        },
+        "value": 0.8013392857142858,
+        "state": "1"
+    },
+    {
+        "number": 18,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 3,
+            "dropout": 0.35000000000000003,
+            "bidirectional": false,
+            "batch_size": 128,
+            "lr": 0.005,
+            "optimizer": "adamw",
+            "scheduler": "linear",
+            "weight_decay": 1e-05,
+            "class_weight": true
+        },
+        "value": 0.8013392857142858,
+        "state": "1"
+    },
+    {
+        "number": 19,
+        "params": {
+            "d_hidden": 32,
+            "n_layers": 3,
+            "dropout": 0.30000000000000004,
+            "bidirectional": false,
+            "batch_size": 128,
+            "lr": 0.005,
+            "optimizer": "adam",
+            "scheduler": "linear",
+            "weight_decay": 1e-05,
+            "class_weight": true
+        },
+        "value": 0.8116175249169436,
+        "state": "1"
+    }
+]

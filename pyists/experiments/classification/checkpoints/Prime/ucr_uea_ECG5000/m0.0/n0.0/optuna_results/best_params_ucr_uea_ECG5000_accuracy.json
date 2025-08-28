@@ -1,0 +1,16 @@
+{
+    "hidden_size": 32,
+    "num_heads": 2,
+    "freq": 10.0,
+    "dropout": 0.1,
+    "temp": 0.05,
+    "lr": 0.001,
+    "batch_size": 32,
+    "weight_decay": 1e-06,
+    "optimizer": "adam",
+    "scheduler": "linear",
+    "best_value": 0.9346666666666666,
+    "dataset": "ucr_uea_ECG5000",
+    "metric": "accuracy",
+    "date": "2025-07-25 13:50:14"
+}

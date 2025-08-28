@@ -1,0 +1,35 @@
+# dataset parameters
+dataset_name: "ucr_uea"
+missing_rate: 0.0
+noise_rate: 0.0
+static_dim: 0
+
+# model parameters
+d_model: 64
+d_ff: 128
+num_stack: 1
+num_heads: 4
+n_iter: 1
+
+# training parameters
+batch_size: 32
+epochs: 50
+optimizer: "adam"
+lr: 5e-4
+num_workers: 0
+device: "cuda"
+scheduler: "none"
+patience: 10
+weight_decay: 1e-3
+l1_reg: 1e-4
+
+# MIAM specific parameters
+alpha: 0.      # FocalLoss alpha parameter
+gamma: 0.      # FocalLoss gamma parameter  
+beta: 1.0       # classification loss weight
+delta: 0.      # reconstruction loss weight
+
+# saving parameters
+saving_path: "./checkpoints"
+model_save_name: "macho_miam.pyists"
+model_saving_strategy: "best"

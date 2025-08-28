@@ -1,0 +1,19 @@
+{
+    "n_layers": 4,
+    "d_model": 128,
+    "n_heads": 2,
+    "d_k": 128,
+    "d_v": 64,
+    "d_ffn": 256,
+    "dropout": 0.1,
+    "attn_dropout": 0.5,
+    "lr": 0.0001,
+    "batch_size": 128,
+    "weight_decay": 1e-06,
+    "optimizer": "AdamW",
+    "scheduler": "linear",
+    "best_value": 0.8151474252491694,
+    "dataset": "physionet_2012",
+    "metric": "roc_auc",
+    "date": "2025-07-21 12:30:31"
+}

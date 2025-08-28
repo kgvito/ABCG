@@ -1,0 +1,19 @@
+{
+    "max_time": 24.0,
+    "type_distance": "squared",
+    "init_time": 0.1,
+    "time_interval": 0.1,
+    "gru_unit": 256,
+    "gru_dropout": 0.3,
+    "pseudo_latent_dropout": 0.2,
+    "lr": 0.0001,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 1e-05,
+    "scheduler": "warmup_cosine",
+    "class_weight": false,
+    "best_value": 0.756,
+    "dataset": "ucr_uea_ECG5000",
+    "metric": "accuracy",
+    "date": "2025-08-02 19:30:20"
+}
